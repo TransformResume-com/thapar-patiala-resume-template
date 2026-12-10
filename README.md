@@ -2,7 +2,7 @@
 
 [Use this template on Transform Resume](https://www.transformresume.com/templates/thapar-patiala-resume-template?ref=github)
 
-![Thapar Patiala Resume Template template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257cf-a942-75de-99ab-00b4cdca9527/1796793863752.webp)
+![Thapar Patiala Resume Template](https://pub-2a22aac0f1e34517967474821ddbc27c.r2.dev/uploads/templates/thumbnails/01a257cf-a942-75de-99ab-00b4cdca9527/1796793863752.webp)
 
 [Download the sample PDF](thapar-patiala-resume-template.pdf)
 
